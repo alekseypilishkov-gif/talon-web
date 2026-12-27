@@ -4,12 +4,224 @@
     <meta charset="UTF-8" />
     <meta name="referrer" content="no-referrer" />
     <link rel="icon" href="data:," />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=contain" />
     <title>Ваш талон!?</title>
-    <script type="module" crossorigin src="./assets/index-ByjU7jTS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bli_SaMo.css">
+    <script type="module" onerror="document.documentElement.dataset.bootError=''" crossorigin src="./assets/index-CpEjAUOO.js"></script>
+    <link id="game-css" fetchpriority="high" media="print" onload="this.media='all'" onerror="document.documentElement.dataset.bootError=''" rel="stylesheet" crossorigin href="./assets/index-t5Fjei4C.css">
   </head>
   <body style="margin: 0; background: #171611; color: #f0dfc7">
-    <div id="root"></div>
+    <style>
+  #boot {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    overflow: auto;
+    background: radial-gradient(ellipse at 48% 36%, #36443a, #192520 65%, #101916);
+    color: #342719;
+    display: flex;
+    padding: 14px;
+    font:
+      16px/1.35 Arial,
+      sans-serif;
+  }
+  #boot,
+  #boot * {
+    box-sizing: border-box;
+  }
+  #boot [hidden],
+  #boot[hidden],
+  #boot .load-failed,
+  [data-boot-error] #boot .load-status {
+    display: none;
+  }
+  #boot article {
+    margin: auto;
+    width: min(100%, 480px);
+    background: linear-gradient(105deg, #eddfc0, #f7edd5 55%, #e6d4b0);
+    box-shadow:
+      3px 8px 19px #0b0e0da3,
+      0 22px 90px #110e0952;
+    container-type: inline-size;
+  }
+  #boot header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6% 7%;
+    border-bottom: 2px dashed #987f5c;
+    text-transform: uppercase;
+    position: relative;
+  }
+  #boot header::before,
+  #boot header::after {
+    content: '';
+    position: absolute;
+    bottom: -2.4cqi;
+    height: 4.4cqi;
+    width: 2.2cqi;
+    background: #1e2a22;
+    border-radius: 0 3cqi 3cqi 0;
+  }
+  #boot header::before {
+    left: 0;
+  }
+  #boot header::after {
+    right: 0;
+    transform: rotate(180deg);
+  }
+  #boot strong {
+    font:
+      bold 9.3cqi/1.05 Georgia,
+      serif;
+    letter-spacing: -0.035em;
+  }
+  #boot b {
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    width: 18cqi;
+    aspect-ratio: 1;
+    border: 0.85cqi double currentColor;
+    border-radius: 50%;
+    color: #943b2c;
+    transform: rotate(10deg);
+    letter-spacing: 0.06em;
+    font:
+      bold 3.4cqi/1.2 Georgia,
+      serif;
+  }
+  #boot b span {
+    border-top: 1px solid;
+    font-size: 5.1cqi;
+  }
+  #boot .load-status,
+  [data-boot-error] #boot .load-failed {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 12px 10px;
+    padding: 6% 7% 8%;
+    font-size: clamp(14px, 4cqi, 19px);
+  }
+  #boot output {
+    font:
+      bold 1.15em Consolas,
+      monospace;
+    color: #214e40;
+  }
+  #boot progress {
+    grid-column: 1/-1;
+    width: 100%;
+    height: 14px;
+    appearance: none;
+    border: 1px solid #71664a;
+    padding: 2px;
+    background: #dfcca6;
+    accent-color: #204e3e;
+  }
+  #boot progress:indeterminate {
+    background: linear-gradient(90deg, transparent, #204e3e, transparent) left center / 30% 8px
+      no-repeat;
+    animation: connect 1.3s ease-in-out infinite alternate;
+  }
+  @keyframes connect {
+    to {
+      background-position: right center;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #boot progress:indeterminate {
+      animation: none;
+    }
+  }
+  #boot progress::-webkit-progress-bar {
+    background: transparent;
+  }
+  #boot progress::-webkit-progress-value {
+    background: #204e3e;
+  }
+  #boot progress::-moz-progress-bar {
+    background: #204e3e;
+  }
+  #boot button,
+  #boot a {
+    grid-column: 1/-1;
+    text-align: center;
+    background: #254c3e;
+    color: #fff2d2;
+    font:
+      bold 17px/1.4 Georgia,
+      serif;
+    padding: 12px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  #boot :is(button, a):hover {
+    background: #16362a;
+  }
+  #boot :is(button, a):focus-visible {
+    outline: 3px solid #873828;
+    outline-offset: 3px;
+  }
+  #boot ::selection {
+    background: #254c3e;
+    color: #fff2d2;
+  }
+</style>
+<section id="boot" data-first="assets/hall-559a5ffdae4874f1.bin" aria-label="Загрузка игры">
+  <article>
+    <header>
+      <strong>Ваш талон!?</strong><b>Окно<span>№ 7</span></b>
+    </header>
+    <div class="load-status" role="status">
+      <span data-title>Подключаемся к окну</span>
+      <output aria-hidden="true">…</output>
+      <progress aria-label="Подготовка рабочего места" max="100"></progress>
+      <button type="button" hidden>Повторить загрузку</button>
+    </div>
+    <div class="load-failed" role="alert">
+      Не удалось открыть игру. Проверьте соединение.
+      <a href="">Обновить страницу</a>
+    </div>
+    <noscript>Для игры включите JavaScript в браузере.</noscript>
+  </article>
+</section>
+
+<script>
+  {
+    const boot = document.getElementById('boot')
+    const path = boot.dataset.first
+    // Use the first connection while the game module is in transit.
+    // No speculative network fetch for a returning visitor.
+    if (path) {
+      const controller = new AbortController()
+      const warm = async () => {
+        try {
+          return (
+            isSecureContext &&
+            (await caches.has('talon-media:' + new URL('.', document.baseURI).pathname))
+          )
+        } catch {
+          return false
+        }
+      }
+      const pending = warm()
+        .then((hit) =>
+          hit
+            ? undefined
+            : fetch(path, {
+                credentials: 'omit',
+                cache: 'force-cache',
+                priority: 'low',
+                signal: controller.signal,
+              }),
+        )
+        .catch(() => null)
+      boot.firstPack = { path, controller, pending }
+    }
+  }
+</script>
+<div id="root"></div>
   </body>
 </html>
